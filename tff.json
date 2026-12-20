@@ -1,28 +1,11 @@
 {
   "surum": 1,
   "saat_dilimi": "Europe/Istanbul",
-  "kontrol_zamani_utc": "2026-12-20T15:44:34.529422+00:00",
+  "kontrol_zamani_utc": "2026-12-20T19:36:01.642238+00:00",
   "durum": "GUNCEL",
-  "son_basarili_kontrol_utc": "2026-12-20T15:44:34.529422+00:00",
-  "gecerli_son_utc": "2026-12-20T16:04:34.529422+00:00",
-  "maclar": [
-    {
-      "mac_id": "317926",
-      "ev_sahibi": "BEŞİKTAŞ A.Ş.",
-      "deplasman": "ÇAYKUR RİZESPOR A.Ş.",
-      "stadyum": "BEŞİKTAŞ PARK - İSTANBUL",
-      "stad_id": "6097",
-      "enlem": 41.0392313,
-      "boylam": 28.9945594,
-      "baslangic": "2026-12-20T19:00:00",
-      "tahmini_bitis_ilk": "2026-12-20T20:50:00",
-      "tahmini_bitis_son": "2026-12-20T21:00:00",
-      "bildirim_zamani": "2026-12-20T20:20:00",
-      "saat_turu": "TAHMINI",
-      "saat_dilimi": "Europe/Istanbul",
-      "kaynak": "https://www.tff.org/Default.aspx?pageId=29&macId=317926"
-    }
-  ],
+  "son_basarili_kontrol_utc": "2026-12-20T19:36:01.642238+00:00",
+  "gecerli_son_utc": "2026-12-20T19:56:01.642238+00:00",
+  "maclar": [],
   "kaynak_kontrolu": {
     "kaynak": "https://www.tff.org/?pageID=198",
     "durum": "DOGRULANDI",
@@ -49,12 +32,7 @@
       }
     ]
   },
-  "degisiklikler": [
-    {
-      "mac_id": "317926",
-      "karar": "YENI_MAC_DOGRULA"
-    }
-  ],
+  "degisiklikler": [],
   "guvenlik_kararlari": [],
   "guncel": true
 }
